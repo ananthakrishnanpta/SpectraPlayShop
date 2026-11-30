@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", "Avenir Next", sans-serif;
+  --font-sans: "Outfit", "Avenir Next", sans-serif;
+  --color-ink: #081018;
+  --color-panel: #101820;
+  --color-panel-2: #17212b;
+  --color-line: #2c3b46;
+  --color-lime: #dff25a;
+  --color-cyan: #5ce1e6;
+  --color-violet: #c7a0ff;
+  --color-amber: #ffc14d;
+  --color-rose: #ff5d73;
+  --color-fog: #d5ddd8;
+  --color-mute: #93a39a;
+}
+
+html {
+  background: #081018;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--color-fog);
+  font-family: var(--font-sans);
+  background-color: #081018;
+  background-image:
+    radial-gradient(900px 420px at 0% -10%, rgba(223, 242, 90, 0.16), transparent 55%),
+    radial-gradient(680px 380px at 100% 0%, rgba(92, 225, 230, 0.12), transparent 50%);
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+button, a, input, select, textarea {
+  font: inherit;
+}
+
+::selection {
+  background: #dff25a;
+  color: #081018;
+}
